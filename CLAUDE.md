@@ -1,6 +1,6 @@
 # Murs et Sang — mémoire de travail
 
-> **Ligne éditoriale (décision de Gabriel, 2026-10-13) : réalisme, fidélité au lore, jouabilité.** C'est un projet personnel, non commercial, **privé** (amis invités, jamais publié).
+> **Ligne éditoriale (décision de Gabriel, 2026-10-13) : réalisme, fidélité au lore, jouabilité.** C'est un projet personnel, non commercial, **code open source (MIT)**.
 > **Refonte quasi totale en cours** : `docs/spec/ERRATA_V3.md` (prime sur ce fichier), mécaniques `docs/spec/26_MECANIQUES_THEORIQUES.md` (validé), multijoueur coopératif `docs/spec/27_MULTIJOUEUR_9_JOUEURS.md` (confirmé le 2026-10-13), coordination `docs/coord/`.
 
 ## Priorités et documents
