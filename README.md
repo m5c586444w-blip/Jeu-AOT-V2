@@ -1,5 +1,21 @@
 # Murs et Sang (titre de travail)
 
+## In English
+
+*Murs et Sang* (working title) is an unofficial, non-commercial grand strategy game set in the world of *Attack on Titan*, built with TypeScript and Vite. It is in active development, and the documentation is mostly in French.
+
+- Deterministic simulation, kept separate from the interface
+- Game data validated with Zod, with lore consistency checks
+- Automated tests with Vitest
+
+![Map of Paradis with the three Walls](docs/screenshots/c1-carte-1366.png)
+
+Quick start (Node.js 22+): `npm ci`, then `npm run dev`.
+
+[Contributing](CONTRIBUTING.md) · [License: MIT for the code](LICENSE), see [scope](NOTICE.md)
+
+## En français
+
 Jeu de grande stratégie **personnel et non commercial** situé dans l'univers de *L'Attaque des Titans*.
 Aucun élément de l'œuvre originale (images, sons, polices propriétaires) n'est reproduit.
 
